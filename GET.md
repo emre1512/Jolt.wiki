@@ -18,7 +18,7 @@ Jolt.GET("Url").AsJSON().MakeRequest(
 Jolt.GET("Url").AsJSON().MakeRequest(
     OnStart: () => { },
     OnComplete: (Result) => { },
-    OnFail: (Error) = { }
+    OnFail: (Error) => { }
 );
 ```
 
