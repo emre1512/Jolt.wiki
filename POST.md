@@ -40,3 +40,52 @@ Jolt.POST("Url").AsJSON().SetCredentials("key", "value").MakeRequest(
 );
 ```
 ***
+
+### Post application/x-www-form-urlencoded
+
+#### Compact form
+
+```cs
+Jolt.POST("Url").AsForm().
+    .AddField("Name", "myName")
+    .AddField("Surname", "mySurname").MakeRequest(
+    OnComplete: (Result) =>
+    {
+        // do something...
+    }
+);
+```
+
+#### With optional callbacks
+
+```cs
+Jolt.POST("Url").AsForm().
+    .AddField("Name", "myName")
+    .AddField("Surname", "mySurname").MakeRequest(
+    OnStart: () => { },
+    OnComplete: (Result) => { },
+    OnFail: (Error) => { }
+);
+```
+
+#### With custom cookies
+
+```cs
+Jolt.POST("Url").AsForm().
+    .SetCookies("CookieName1", "CookieValue1")
+    .AddField("Name", "myName")
+    .AddField("Surname", "mySurname").MakeRequest(
+    OnComplete: (Result) => { }
+);
+
+#### With authentication
+
+```cs
+Jolt.POST("Url").AsForm().
+    .SetCredentials("key", "value")
+    .AddField("Name", "myName")
+    .AddField("Surname", "mySurname").MakeRequest(
+    OnComplete: (Result) => { }
+);
+```
+***
