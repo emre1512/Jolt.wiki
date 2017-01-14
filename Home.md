@@ -7,4 +7,4 @@
     - [HEAD](https://github.com/emre1512/Jolt/wiki/HEAD)
 - **Ftp**
     - [Upload](https://github.com/emre1512/Jolt/wiki/Upload)
-    - Download
+    - [Download](https://github.com/emre1512/Jolt/wiki/Download)
