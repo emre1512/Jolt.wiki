@@ -77,6 +77,7 @@ Jolt.POST("Url").AsForm().
     .AddField("Surname", "mySurname").MakeRequest(
     OnComplete: (Result) => { }
 );
+```
 
 #### With authentication
 
