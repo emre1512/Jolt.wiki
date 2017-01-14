@@ -25,7 +25,10 @@ Jolt.GET("Url").AsJSON().MakeRequest(
 - With custom cookies
 
 ```cs
-Jolt.GET("Url").AsJSON().SetCookies("Name", "Value").MakeRequest(
+Jolt.GET("Url").AsJSON()
+    .SetCookies("CookieName1", "CookieValue1")
+    .SetCookies("CookieName2", "CookieValue2")
+    .MakeRequest(
     OnComplete: (Result) => { }
 );
 ```
@@ -34,6 +37,47 @@ Jolt.GET("Url").AsJSON().SetCookies("Name", "Value").MakeRequest(
 
 ```cs
 Jolt.GET("Url").AsJSON().SetCredentials("key", "value").MakeRequest(
+    OnComplete: (Result) => { }
+);
+```
+
+### Get Files
+
+- Compact form
+
+```cs
+Jolt.GET("Url").AsFile().SaveTo("C:\\image.jpg").MakeRequest(
+    OnComplete: () => { }
+);
+```
+
+- With optional callbacks
+
+```cs
+Jolt.GET("Url").AsFile().SaveTo("C:\\image.jpg").MakeRequest(
+    OnStart: () => { },    
+    OnComplete: () => { },
+    OnFail: (Error) => { },
+    OnProgress: (BytesRecieved, TotalBytes, ProgressPercentage) => { }
+);
+```
+
+- With custom cookies
+
+```cs
+Jolt.GET("Url").AsFile().SaveTo("C:\\image.jpg")
+    .SetCookies("CookieName1", "CookieValue1")
+    .SetCookies("CookieName2", "CookieValue2")
+    .MakeRequest(
+    OnComplete: () => { }
+);
+```
+
+- With authentication
+
+```cs
+Jolt.GET("Url").AsFile().SaveTo("C:\\image.jpg")
+    .SetCredentials("key", "value").MakeRequest(
     OnComplete: (Result) => { }
 );
 ```
