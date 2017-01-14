@@ -3,7 +3,7 @@
     - [GET](https://github.com/emre1512/Jolt/wiki/GET)
     - [POST](https://github.com/emre1512/Jolt/wiki/POST)
     - [PUT](https://github.com/emre1512/Jolt/wiki/PUT)
-    - DELETE
+    - [DELETE](https://github.com/emre1512/Jolt/wiki/DELETE)
     - HEAD
 - **Ftp**
     - Upload
