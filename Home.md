@@ -6,5 +6,5 @@
     - [DELETE](https://github.com/emre1512/Jolt/wiki/DELETE)
     - [HEAD](https://github.com/emre1512/Jolt/wiki/HEAD)
 - **Ftp**
-    - Upload
+    - [Upload](https://github.com/emre1512/Jolt/wiki/Upload)
     - Download
