@@ -1,4 +1,4 @@
-### Putt files
+### Put files
 
 #### Compact form
 
