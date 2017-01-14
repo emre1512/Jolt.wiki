@@ -1,7 +1,7 @@
 
 ### Get JSON
 
-- Compact form
+#### Compact form
 
 ```cs
 Jolt.GET("Url").AsJSON().MakeRequest(
@@ -12,7 +12,7 @@ Jolt.GET("Url").AsJSON().MakeRequest(
 );
 ```
 
-- With optional callbacks
+#### With optional callbacks
 
 ```cs
 Jolt.GET("Url").AsJSON().MakeRequest(
@@ -22,7 +22,7 @@ Jolt.GET("Url").AsJSON().MakeRequest(
 );
 ```
 
-- With custom cookies
+#### With custom cookies
 
 ```cs
 Jolt.GET("Url").AsJSON()
@@ -33,17 +33,17 @@ Jolt.GET("Url").AsJSON()
 );
 ```
 
-- With authentication
+#### With authentication
 
 ```cs
 Jolt.GET("Url").AsJSON().SetCredentials("key", "value").MakeRequest(
     OnComplete: (Result) => { }
 );
 ```
-
+***
 ### Get Files
 
-- Compact form
+#### Compact form
 
 ```cs
 Jolt.GET("Url").AsFile().SaveTo("C:\\image.jpg").MakeRequest(
@@ -51,7 +51,7 @@ Jolt.GET("Url").AsFile().SaveTo("C:\\image.jpg").MakeRequest(
 );
 ```
 
-- With optional callbacks
+#### With optional callbacks
 
 ```cs
 Jolt.GET("Url").AsFile().SaveTo("C:\\image.jpg").MakeRequest(
@@ -62,7 +62,7 @@ Jolt.GET("Url").AsFile().SaveTo("C:\\image.jpg").MakeRequest(
 );
 ```
 
-- With custom cookies
+#### With custom cookies
 
 ```cs
 Jolt.GET("Url").AsFile().SaveTo("C:\\image.jpg")
@@ -73,11 +73,54 @@ Jolt.GET("Url").AsFile().SaveTo("C:\\image.jpg")
 );
 ```
 
-- With authentication
+#### With authentication
 
 ```cs
 Jolt.GET("Url").AsFile().SaveTo("C:\\image.jpg")
     .SetCredentials("key", "value").MakeRequest(
+    OnComplete: (Result) => { }
+);
+```
+***
+
+### Get text/string
+
+#### Compact form
+
+```cs
+Jolt.GET("Url").AsText().MakeRequest(
+    OnComplete: (Result) =>
+    {
+        // do something...
+    }
+);
+```
+
+#### With optional callbacks
+
+```cs
+Jolt.GET("Url").AsText().MakeRequest(
+    OnStart: () => { },
+    OnComplete: (Result) => { },
+    OnFail: (Error) => { }
+);
+```
+
+#### With custom cookies
+
+```cs
+Jolt.GET("Url").AsText()
+    .SetCookies("CookieName1", "CookieValue1")
+    .SetCookies("CookieName2", "CookieValue2")
+    .MakeRequest(
+    OnComplete: (Result) => { }
+);
+```
+
+#### With authentication
+
+```cs
+Jolt.GET("Url").AsText().SetCredentials("key", "value").MakeRequest(
     OnComplete: (Result) => { }
 );
 ```
