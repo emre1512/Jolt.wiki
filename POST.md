@@ -89,3 +89,55 @@ Jolt.POST("Url").AsForm().
 );
 ```
 ***
+
+### Post multipart/form-data
+
+#### Compact form
+
+```cs
+Jolt.POST("Url").AsMultipart()
+    .AddFile(C:\\image.jpg)
+    .AddField("Name", "myName")
+    .AddField("Surname", "mySurname").MakeRequest(
+    OnComplete: (Result) =>
+    {
+        // do something...
+    }
+);
+```
+
+#### With optional callbacks
+
+```cs
+Jolt.POST("Url").AsMultipart()
+    .AddFile(C:\\image.jpg)
+    .AddField("Name", "myName")
+    .AddField("Surname", "mySurname").MakeRequest(
+    OnStart: () => { },
+    OnComplete: (Result) => { },
+    OnFail: (Error) => { },
+    OnProgress: (BytesRecieved, TotalBytes, ProgressPercentage) = { }
+);
+```
+
+#### With custom cookies
+
+```cs
+Jolt.POST("Url").AsMultipart()
+    .SetCookies("CookieName1", "CookieValue1")
+    .AddFile(C:\\image.jpg)
+    .AddField("Surname", "mySurname").MakeRequest(
+    OnComplete: (Result) => { }
+);
+```
+
+#### With authentication
+
+```cs
+Jolt.POST("Url").AsMultipart().
+    .AddFile(C:\\image.jpg)
+    .AddField("Surname", "mySurname")
+    .SetCredentials("key", "value").MakeRequest(
+    OnComplete: (Result) => { }
+);
+```
