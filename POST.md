@@ -3,7 +3,7 @@
 #### Compact form
 
 ```cs
-Jolt.POST("Url").AsJSON().MakeRequest(
+Jolt.POST("Url").AsJSON(YourJSONObject).MakeRequest(
     OnComplete: (Result) =>
     {
         // do something...
@@ -14,7 +14,7 @@ Jolt.POST("Url").AsJSON().MakeRequest(
 #### With optional callbacks
 
 ```cs
-Jolt.POST("Url").AsJSON().MakeRequest(
+Jolt.POST("Url").AsJSON(YourJSONObject).MakeRequest(
     OnStart: () => { },
     OnComplete: (Result) => { },
     OnFail: (Error) => { }
@@ -24,7 +24,7 @@ Jolt.POST("Url").AsJSON().MakeRequest(
 #### With custom cookies
 
 ```cs
-Jolt.POST("Url").AsJSON()
+Jolt.POST("Url").AsJSON(YourJSONObject)
     .SetCookies("CookieName1", "CookieValue1")
     .SetCookies("CookieName2", "CookieValue2")
     .MakeRequest(
@@ -35,7 +35,7 @@ Jolt.POST("Url").AsJSON()
 #### With authentication
 
 ```cs
-Jolt.POST("Url").AsJSON().SetCredentials("key", "value").MakeRequest(
+Jolt.POST("Url").AsJSON(YourJSONObject).SetCredentials("key", "value").MakeRequest(
     OnComplete: (Result) => { }
 );
 ```
