@@ -17,7 +17,7 @@ Jolt.PUT("Url").AddFile("C:\\image.jpg").MakeRequest(
     OnStart: () => { },
     OnComplete: () => { },
     OnFail: (Error) => { },
-    OnProgress: (BytesRecieved, TotalBytes, ProgressPercentage) = { }
+    OnProgress: (BytesRecieved, TotalBytes, ProgressPercentage) => { }
 );
 ```
 
