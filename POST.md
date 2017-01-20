@@ -46,7 +46,7 @@ Jolt.POST("Url").AsJSON(YourJSONObject).SetCredentials("key", "value").MakeReque
 #### Compact form
 
 ```cs
-Jolt.POST("Url").AsForm().
+Jolt.POST("Url").AsForm()
     .AddField("Name", "myName")
     .AddField("Surname", "mySurname").MakeRequest(
     OnComplete: (Result) =>
@@ -59,7 +59,7 @@ Jolt.POST("Url").AsForm().
 #### With optional callbacks
 
 ```cs
-Jolt.POST("Url").AsForm().
+Jolt.POST("Url").AsForm()
     .AddField("Name", "myName")
     .AddField("Surname", "mySurname").MakeRequest(
     OnStart: () => { },
@@ -71,7 +71,7 @@ Jolt.POST("Url").AsForm().
 #### With custom cookies
 
 ```cs
-Jolt.POST("Url").AsForm().
+Jolt.POST("Url").AsForm()
     .SetCookies("CookieName1", "CookieValue1")
     .AddField("Name", "myName")
     .AddField("Surname", "mySurname").MakeRequest(
@@ -82,7 +82,7 @@ Jolt.POST("Url").AsForm().
 #### With authentication
 
 ```cs
-Jolt.POST("Url").AsForm().
+Jolt.POST("Url").AsForm()
     .SetCredentials("key", "value")
     .AddField("Name", "myName")
     .AddField("Surname", "mySurname").MakeRequest(
@@ -135,7 +135,7 @@ Jolt.POST("Url").AsMultipart()
 #### With authentication
 
 ```cs
-Jolt.POST("Url").AsMultipart().
+Jolt.POST("Url").AsMultipart()
     .AddFile(C:\\image.jpg)
     .AddField("Surname", "mySurname")
     .SetCredentials("key", "value").MakeRequest(
