@@ -25,7 +25,7 @@ Jolt.DELETE("Url").MakeRequest(
 #### With custom cookies
 
 ```cs
-Jolt.DELETE("Url").
+Jolt.DELETE("Url")
     .SetCookies("CookieName1", "CookieValue1")
     .SetCookies("CookieName2", "CookieValue2").MakeRequest(
     OnComplete: (Result) => { }
