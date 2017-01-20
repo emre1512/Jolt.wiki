@@ -25,7 +25,7 @@ Jolt.HEAD("Url").MakeRequest(
 #### With custom cookies
 
 ```cs
-Jolt.HEAD("Url").
+Jolt.HEAD("Url")
     .SetCookies("CookieName1", "CookieValue1")
     .SetCookies("CookieName2", "CookieValue2").MakeRequest(
     OnComplete: (Result) => { }
